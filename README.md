@@ -1,0 +1,67 @@
+# From app reviews to a roadmap: NoiseFit
+
+[![From app reviews to a roadmap: NoiseFit](docs/cover.png)](https://piku020505.github.io/noisefit-review-roadmap/)
+
+A product case built on 7,581 public Google Play reviews of NoiseFit, the companion app for Noise smartwatches (2021-2025), benchmarked against Samsung Health, Google Fit and Fitbit. It asks what's dragging the reviews down and what the next roadmap should fix first.
+
+**Short answer:** Reliability is no longer the main problem. Pairing complaints fell from 47% to 27% of 1-2 star reviews, and sync complaints from 29% to 10%. The new problem is the Gold paywall. Since July 2024, 57% of 1-2 star reviews mention watch faces or the paywall, up from 17%. 78% of those paywall reviews are about watch faces or setting your own photo. The top roadmap bet is to make basic watch-face customisation free again and keep Gold for premium extras. The memo includes the PRD and a test design.
+
+[![Play](https://img.shields.io/badge/%E2%96%B6%20PLAY-Swipe_the_Complaints-ff4f7b?style=for-the-badge)](https://piku020505.github.io/noisefit-review-roadmap/) [![Memo](https://img.shields.io/badge/Read_the_memo_and_PRD-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
+
+**▶ [Play Swipe the Complaints](https://piku020505.github.io/noisefit-review-roadmap/)**: a phone where you swipe 12 real Play Store reviews into complaint piles, then build a 3-item roadmap. Every number in it comes from the analysis in this repo. The full chart explorer is [here](https://piku020505.github.io/noisefit-review-roadmap/evidence.html).
+
+[![Swipe the Complaints gameplay](docs/preview.gif)](https://piku020505.github.io/noisefit-review-roadmap/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![matplotlib](https://img.shields.io/badge/matplotlib-11557c) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222?logo=githubpages&logoColor=white)
+
+![Rating and paywall mentions](charts/1-rating-and-paywall.png)
+
+## Roadmap
+
+| # | Bet | 1-star reviews since Jul 2024 | Trend vs 2021-22 |
+|---|---|---|---|
+| 1 | Make basic watch-face customisation free again | 426 | +41 pts |
+| 2 | Pairing reliability: diagnostics and a guided re-pair flow | 209 | −20 pts, still above peers |
+| 3 | Support routing: in-app tickets with a visible status | 101 | flat |
+| 4 | Watch hardware faults (for the hardware team) | 66 | +4 pts |
+
+![Theme shift](charts/2-theme-shift.png)
+
+![Benchmark](charts/3-benchmark.png)
+
+## Method
+
+1. **Themes.** I wrote a keyword dictionary of 11 complaint themes (`src/themes.py`) after reading samples of 1-2 star reviews.
+2. **Check.** I hand-checked the tags on two random samples of 40 negative reviews: 88% and 86% were correct (`outputs/theme_check.csv`).
+3. **Compare.** Theme shares by half-year, before and after the paywall, and against three peer apps tagged with the same rules.
+4. **Rank.** The roadmap is ranked by one-star reviews since July 2024, with the trend alongside. Effort is my own estimate as a PM and is labelled as one.
+
+| Path | What it does |
+|---|---|
+| `src/analysis.py` | Tags themes and builds every table in `outputs/` |
+| `src/themes.py` | The theme dictionary |
+| `src/charts.py` | The three charts above |
+| `src/build_page.py`, `src/game_template.html`, `src/page_template.html` | The interactive page in `docs/` |
+
+```bash
+pip install -r requirements.txt
+# download all_reviews.csv from Hugging Face (lara-popovic/google_play_store_reviews) into data/
+python src/analysis.py data/all_reviews.csv
+python src/charts.py
+python src/build_page.py
+```
+
+## Limits
+
+- The review sample skews negative for every app (66 to 80% are 1-2 stars), so the numbers here compare periods and apps. They aren't the store rating.
+- Reviews show what people complain about, not how many users are affected or what a fix is worth in revenue. The PRD sets up a test to measure that.
+- The Gold launch date is inferred from when complaints first appear, not taken from release notes.
+- No raw reviews or reviewer names are committed. The repo has aggregates plus the 12 short review quotes used in the game (text only, no names).
+
+## Other cases in this series
+
+All four, played as games: **[Case Files](https://case-files-pravin.vercel.app/)**
+
+- [Where to open one delivery kitchen in Bangalore](https://github.com/piku020505/bangalore-kitchen-gap) (Founder's office)
+- [What late deliveries cost a marketplace](https://github.com/piku020505/olist-late-deliveries) (Strategy & ops)
+- [Turning early grocery orders into a weekly habit](https://github.com/piku020505/instacart-habits) (Growth & CRM)
