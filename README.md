@@ -1,14 +1,14 @@
 # From app reviews to a roadmap: NoiseFit
 
-[![From app reviews to a roadmap: NoiseFit](docs/cover.png)](https://piku020505.github.io/noisefit-review-roadmap/)
+[![From app reviews to a roadmap: NoiseFit](docs/cover.png)](https://tanishka9087.github.io/noisefit-review-roadmap/)
 
 A product case built on 7,581 public Google Play reviews of NoiseFit, the companion app for Noise smartwatches (2021-2025), benchmarked against Samsung Health, Google Fit and Fitbit. It asks what's dragging the reviews down and what the next roadmap should fix first.
 
 **Short answer:** Reliability is no longer the main problem. Pairing complaints fell from 47% to 27% of 1-2 star reviews, and sync complaints from 29% to 10%. The new problem is the Gold paywall. Since July 2024, 57% of 1-2 star reviews mention watch faces or the paywall, up from 17%. 78% of those paywall reviews are about watch faces or setting your own photo. The top roadmap bet is to make basic watch-face customisation free again and keep Gold for premium extras. The memo includes the PRD and a test design.
 
-[![Play](https://img.shields.io/badge/%E2%96%B6%20PLAY-Swipe_the_Complaints-ff4f7b?style=for-the-badge)](https://piku020505.github.io/noisefit-review-roadmap/) [![Memo](https://img.shields.io/badge/Read_the_memo_and_PRD-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
+[![Play](https://img.shields.io/badge/%E2%96%B6%20PLAY-Swipe_the_Complaints-ff4f7b?style=for-the-badge)](https://tanishka9087.github.io/noisefit-review-roadmap/) [![Memo](https://img.shields.io/badge/Read_the_memo_and_PRD-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
 
-**▶ [Play Swipe the Complaints](https://piku020505.github.io/noisefit-review-roadmap/)**: a phone where you swipe 12 real Play Store reviews into complaint piles, then build a 3-item roadmap. Every number in it comes from the analysis in this repo. The full chart explorer is [here](https://piku020505.github.io/noisefit-review-roadmap/evidence.html).
+**▶ [Play Swipe the Complaints](https://tanishka9087.github.io/noisefit-review-roadmap/)**: a phone where you swipe 12 real Play Store reviews into complaint piles, then build a 3-item roadmap. Every number in it comes from the analysis in this repo. The full chart explorer is [here](https://tanishka9087.github.io/noisefit-review-roadmap/evidence.html).
 
 [![Swipe the Complaints gameplay](docs/preview.gif)](https://piku020505.github.io/noisefit-review-roadmap/)
 
@@ -65,3 +65,9 @@ All four, played as games: **[Case Files](https://case-files-pravin.vercel.app/)
 - [Where to open one delivery kitchen in Bangalore](https://github.com/piku020505/bangalore-kitchen-gap) (Founder's office)
 - [What late deliveries cost a marketplace](https://github.com/piku020505/olist-late-deliveries) (Strategy & ops)
 - [Turning early grocery orders into a weekly habit](https://github.com/piku020505/instacart-habits) (Growth & CRM)
+
+---
+
+### Attribution
+- **Original project:** [Pravin Kumar Mahato (`piku020505`)](https://github.com/piku020505/noisefit-review-roadmap)
+- **Repository organization, security hardening & deployment:** [tanishka9087](https://github.com/tanishka9087)
